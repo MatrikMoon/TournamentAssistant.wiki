@@ -1,3 +1,3 @@
 Welcome to the TournamentAssistant wiki!
 
-### Usage pages on the right --->
+### Use pages on the right --->
