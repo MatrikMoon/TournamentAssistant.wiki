@@ -4,7 +4,7 @@
     * Use the default server
     * [Or host your own server](https://github.com/MatrikMoon/TournamentAssistant/wiki) 
 
-2. To check the host’s ID, use `/list-hosts`. A message will appear showing you the different servers that are currently being hosted:
+2. To check the host’s ID, use `/list-hosts`. A message will appear showing you the different servers that are currently being hosted:                     
         ![Setting up Qualifiers for TA](https://user-images.githubusercontent.com/83737634/200908308-4221fb14-29eb-4ae7-b6c3-9c5f2ffab467.jpg)
 
 We are going to need the server’s ID for the next steps!
